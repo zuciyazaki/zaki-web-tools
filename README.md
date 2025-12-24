@@ -147,8 +147,8 @@ These tools are designed for:
 ## 📚 Learn More
 
 - **Main Site:** https://zuciyazaki.com
-- **Professional Portfolio:** https://dominicmetz.com
-- **GitHub:** https://github.com/yourusername
+- **Professional Portfolio:** https://zuciyazaki.com
+- **GitHub:** https://github.com/zuciyazaki
 
 ---
 
